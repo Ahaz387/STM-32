@@ -169,25 +169,6 @@ Recommended software:
 * PlatformIO
 * Arduino IDE (STM32 core)
 
----
-
-# Project Structure
-
-```text
-Project/
-├── Hardware/
-│   ├── Schematic
-│   ├── PCB Layout
-│   └── Gerber Files
-├── Firmware/
-│   ├── Core
-│   ├── Drivers
-│   └── Libraries
-├── Documentation/
-└── README.md
-```
-
----
 
 # Assembly Notes
 
@@ -224,7 +205,7 @@ Recommended initial tests:
 
 # Author
 
-Designed by Beatrice
+Designed by Ahaz
 
 ---
 
